@@ -1,0 +1,6 @@
+.env
+/logs/
+/vendor/
+php-server*.log
+responsive-check/
+responsive-check-after/
